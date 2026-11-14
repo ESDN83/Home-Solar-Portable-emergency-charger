@@ -238,6 +238,8 @@ Die Steuerung erfolgt über ein **0-10V Potentiometer-Modul**, welches an den CN
 | Gesamtaufbau | ![Assembly](images/20260126_002311.jpg) |
 | DC-Verkabelung | ![DC Wiring](images/20260126_002315.jpg) |
 | Steuereinheit | ![Control](images/20260126_002328.jpg) |
+| Berührungsschutz-Kappen Ampere-/Voltmeter | ![Meter Caps](images/community-kappen-amperemeter-voltmeter.jpg) |
+| Zubehör: Adapter, Y-Stecker mit Diode, Solarkabel | ![Accessories](images/zubehoer-adapter-y-stecker.jpg) |
 
 </details>
 

@@ -62,6 +62,10 @@
 | **CEE Adapter 1** | CEE Stecker auf Schuko Kupplung | 9,59€ | [Amazon B0D32VCTH4](https://www.amazon.de/dp/B0D32VCTH4) |
 | **CEE Adapter 2** | Schuko Stecker auf CEE Kupplung | 9,49€ | [Amazon B0DXCDVQ6L](https://www.amazon.de/dp/B0DXCDVQ6L) |
 
+**Zubehör / Accessories:** CEE-Schuko-Adapterkabel, MC4-Y-Stecker mit Diode, Solar-Anschlusskabel und MC4-Montageschlüssel / CEE-Schuko adapter cables, MC4 Y plugs with diode, solar connection cable and MC4 spanner
+
+![Zubehör: Adapter, Y-Stecker mit Diode, Solarkabel / Accessories](images/zubehoer-adapter-y-stecker.jpg)
+
 ---
 
 ## 🖨️ 3D-Druck Teile / 3D Printed Parts
@@ -101,6 +105,10 @@ Forennutzer **[ttoommeekk](https://www.photovoltaikforum.com/core/user/216026-tt
 | **Heschen-Kappe V3** | Kabel-Aussparungen weniger hoch, dadurch besserer Berührungsschutz |
 
 > 💡 Die Druckdateien (STL/STEP/3MF) gibt es auf [Thingiverse (thing:7433689)](https://www.thingiverse.com/thing:7433689). Danke an ttoommeekk!
+
+**Eingebaut / Installed:** Kappen auf Amperemeter und Voltmeter (Rückseite der Deckplatte) / Caps fitted on the ammeter and voltmeter (back of the cover plate)
+
+![Community-Kappen auf Amperemeter und Voltmeter / Community caps installed](images/community-kappen-amperemeter-voltmeter.jpg)
 
 ---
 

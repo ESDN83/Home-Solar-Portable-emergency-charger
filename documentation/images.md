@@ -10,4 +10,5 @@
 ![20260126_002357.jpg](images/20260126_002357.jpg)
 ![20260205_145027.jpg](images/20260205_145027.jpg)
 ![20260205_144958.jpg](images/20260205_144958.jpg)
-
+![zubehoer-adapter-y-stecker.jpg](images/zubehoer-adapter-y-stecker.jpg)
+![community-kappen-amperemeter-voltmeter.jpg](images/community-kappen-amperemeter-voltmeter.jpg)
